@@ -62,3 +62,7 @@ Keep the file outside the phone. To restore an `.fcb` backup, install the app an
 ## If Android blocks the installation
 
 Android warns about apps installed outside a store, and Play Protect may show a notice because of the accessibility service. Continue only if the SHA-256 matches. Google is also introducing developer verification for these apps: depending on your country and the date, Android may require extra steps or refuse the installation.
+
+## Need help?
+
+Open a [GitHub issue](https://github.com/owinsrpt-pixel/fgo-bond-tracker-public/issues) with your phone model, Android version and the message you see.

@@ -94,4 +94,4 @@ The panel shows the reason. The most common ones:
 | `CONTEXT_LOST`, `VISIBILITY_TIMEOUT` | The game was not visible for too long |
 | `INTERRUPTION_TIMEOUT` | Something covered the game for more than 60 seconds |
 
-To report a problem, tap **Export diagnostics**. The file has game steps and times. It has no images, profile or party names, or names of other apps. Read it before you share it.
+To report a problem, tap **Export diagnostics** and open a [GitHub issue](https://github.com/owinsrpt-pixel/fgo-bond-tracker-public/issues). The file has game steps and times. It has no images, profile or party names, or names of other apps. Read it before you share it, because issues are public.

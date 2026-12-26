@@ -5,7 +5,7 @@
 > **Status: Public Beta 1.0.0, in preparation. There is no download yet.**
 > The app has been tested on Android emulators, and local testers are about to try it on real phones. **Farming Automata has not been confirmed on a physical phone in this edition.** This page will be updated with their results.
 
-[Features](#features) · [Compatibility](#compatibility) · [Installation](#installation) · [FAQ](#frequently-asked-questions) · [Known limitations](#known-limitations) · [Privacy](PRIVACY_POLICY.md) · [Support the project](#support-the-project)
+[Features](#features) · [Compatibility](#compatibility) · [Installation](#installation) · [FAQ](#frequently-asked-questions) · [Known limitations](#known-limitations) · [Privacy](PRIVACY_POLICY.md) · [Help and contact](#help-and-contact) · [Support the project](#support-the-project)
 
 ## Features
 
@@ -101,6 +101,11 @@ Until then, there is no official APK. Do not install a file that claims to be on
 - New game content appears after Atlas Academy publishes it and you update the catalog.
 - There are no automatic updates.
 - Google is introducing developer verification for apps installed outside the Play Store. Depending on your country and the date, Android may block the installation or ask for extra steps.
+
+## Help and contact
+
+- **Technical support and bug reports:** [GitHub Issues](https://github.com/owinsrpt-pixel/fgo-bond-tracker-public/issues). Include your phone model, Android version and app version. Issues are public, so do not post personal data, backups or passwords.
+- **Privacy and other questions:** [fgobondtracker@gmail.com](mailto:fgobondtracker@gmail.com)
 
 ## Support the project
 

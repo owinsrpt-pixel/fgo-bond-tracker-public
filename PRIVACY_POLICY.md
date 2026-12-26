@@ -1,10 +1,8 @@
 # Privacy policy
 
-> **Draft.** The effective date and a contact will be added before the first download is available.
-
 **App:** FGO Bond Tracker, Public Beta 1.0.0 (`com.fgo.bondtracker.app`)
-**Effective date:** pending
-**Contact:** pending
+**Effective date:** December 26, 2026
+**Contact:** [fgobondtracker@gmail.com](mailto:fgobondtracker@gmail.com)
 
 ## Summary
 
@@ -71,6 +69,12 @@ You choose where they are saved. If that folder syncs to a cloud service, the fi
 Screen sharing and the accessibility service are allowed separately, and only by you.
 
 The app does not request location, camera, microphone, contacts, phone, SMS or access to all your files.
+
+## Contact and support
+
+For privacy questions, write to [fgobondtracker@gmail.com](mailto:fgobondtracker@gmail.com). If you do, the developer receives your address and what you send, and uses them only to answer you.
+
+Technical support is on [GitHub Issues](https://github.com/owinsrpt-pixel/fgo-bond-tracker-public/issues). Issues are public: do not post personal data, backups or passwords there, and read a diagnostic log before you attach it.
 
 ## Changes
 
