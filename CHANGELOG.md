@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0 Public Beta (version code 2) · not released yet
+## 1.0.0 Public Beta (version code 3) · not released yet
 
 First public version. Farming Automata has not been confirmed on a physical phone in this edition.
 
@@ -13,3 +13,4 @@ First public version. Farming Automata has not been confirmed on a physical phon
 - Collection backups and encrypted complete backups.
 - Privacy & Data page, with deletion of captures and session logs.
 - Open-source licenses inside the app.
+- Special Thanks & Acknowledgements for Atlas Academy, Chaldea and Fate/Grand Automata.

@@ -30,7 +30,7 @@ First public version. A free, unofficial Android companion to record Servant Bon
 
 | | |
 |---|---|
-| Version | 1.0.0 (version code 2), Public Beta |
+| Version | 1.0.0 (version code 3), Public Beta |
 | Package | `com.fgo.bondtracker.app` |
 | Android | 8.0 or later; 14 or later for Farming Automata |
 | Files | `arm64-v8a` and `universal` APK, with their SHA-256 in `SHA256SUMS.txt` |

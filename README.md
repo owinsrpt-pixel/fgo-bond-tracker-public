@@ -115,9 +115,9 @@ Until then, there is no official APK. Do not install a file that claims to be on
 
 - [Atlas Academy](https://atlasacademy.io/), for the game data, available under [ODC-BY 1.0](https://opendatacommons.org/licenses/by/1-0/).
 - [Chaldea](https://chaldea.center/), Narumi and contributors, for their work and guidance.
-- [Fate/Grand Automata](https://github.com/Fate-Grand-Automata/FGA) and its contributors. Farming Automata adapts parts of FGA under the MIT License.
+- [Fate/Grand Automata](https://github.com/Fate-Grand-Automata/FGA) (FGA) and its contributors, for their work on FGO farming automation. Farming Automata adapts parts of FGA v3094 (strategy command format, configuration import and battle logic) under the [MIT License](https://github.com/Fate-Grand-Automata/FGA/blob/master/LICENSE), copyright (c) 2017 Jerry Ho 何建霖. [Support Fate/Grand Automata](https://ko-fi.com/fategrandautomata).
 
-None of these projects is affiliated with FGO Bond Tracker. See the [third-party notices](THIRD_PARTY_NOTICES.md).
+FGO Bond Tracker is independent and is not officially affiliated with any of these projects. See the [third-party notices](THIRD_PARTY_NOTICES.md).
 
 ## Unofficial project
 
