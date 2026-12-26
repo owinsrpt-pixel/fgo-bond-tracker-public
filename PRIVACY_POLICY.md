@@ -72,7 +72,7 @@ The app does not request location, camera, microphone, contacts, phone, SMS or a
 
 ## Contact and support
 
-For privacy questions, write to [fgobondtracker@gmail.com](mailto:fgobondtracker@gmail.com). If you do, the developer receives your address and what you send, and uses them only to answer you.
+For privacy questions, write to [fgobondtracker@gmail.com](mailto:fgobondtracker@gmail.com). If you do, the developer receives your address and what you send, and uses them to respond to your inquiries, provide technical support, investigate reported issues, and maintain the application.
 
 Technical support is on [GitHub Issues](https://github.com/owinsrpt-pixel/fgo-bond-tracker-public/issues). Issues are public: do not post personal data, backups or passwords there, and read a diagnostic log before you attach it.
 
