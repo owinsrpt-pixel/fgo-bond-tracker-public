@@ -1,0 +1,13 @@
+# This repository holds documents only.
+*.apk
+*.aab
+*.jks
+*.keystore
+*.p12
+*.pem
+*.properties
+*.fcb
+*.jsonl
+*.json
+*.db
+*.zip
